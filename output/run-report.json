@@ -1,0 +1,92 @@
+[
+  {
+    "startTime": "2026-08-21T14:47:25.994Z",
+    "duration": 0.339,
+    "pages_fetched": 0,
+    "cache_hits": 63,
+    "valid_records": 60,
+    "invalid_records": 0,
+    "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T14:47:37.202Z",
+    "duration": 0.331,
+    "pages_fetched": 0,
+    "cache_hits": 63,
+    "valid_records": 60,
+    "invalid_records": 0,
+    "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T14:47:57.941Z",
+    "duration": 12.268,
+    "pages_fetched": 15,
+    "cache_hits": 48,
+    "valid_records": 60,
+    "invalid_records": 0,
+    "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T15:05:43.880Z",
+    "duration": 14.741,
+    "pages_fetched": 18,
+    "cache_hits": 0,
+    "valid_records": 15,
+    "invalid_records": 0,
+    "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T15:08:13.540Z",
+    "duration": 0.163,
+    "pages_fetched": 0,
+    "cache_hits": 18,
+    "valid_records": 15,
+    "invalid_records": 0,
+    "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T15:10:22.338Z",
+    "duration": 0.163,
+    "pages_fetched": 0,
+    "cache_hits": 18,
+    "valid_records": 15,
+    "invalid_records": 0,
+    "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T15:10:42.132Z",
+    "duration": 13.68,
+    "pages_fetched": 15,
+    "cache_hits": 0,
+    "valid_records": 12,
+    "invalid_records": 0,
+    "failed_pages": 3
+  },
+  {
+    "startTime": "2026-08-21T15:13:31.808Z",
+    "duration": 5.799,
+    "pages_fetched": 6,
+    "cache_hits": 0,
+    "valid_records": 3,
+    "invalid_records": 0,
+    "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T15:14:47.779Z",
+    "duration": 42.868,
+    "pages_fetched": 57,
+    "cache_hits": 6,
+    "valid_records": 60,
+    "invalid_records": 0,
+    "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T15:15:54.571Z",
+    "duration": 16.731,
+    "pages_fetched": 21,
+    "cache_hits": 63,
+    "valid_records": 80,
+    "invalid_records": 0,
+    "failed_pages": 0
+  }
+]
