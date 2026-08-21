@@ -4,7 +4,6 @@ This webscraper is designed to scrape book data from [books.toscrape.com](https:
 * Site : [books.toscrape.com](https://books.toscrape.com)
 * Why: The chosen website is a sandbox and intended for web scrapping.
 * Data Collected: title, product_url, price_text, price_gbp, availability_text, rating_text, description
-* Limitations: Limited only to the first 3 catalogue pages (Travel, Mystery, Historical Fiction)
 * robot.txt: /robots.txt path returned undefined, meaning that the site has no restriction on what data to scrape.
 
 <br>
