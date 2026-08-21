@@ -88,5 +88,14 @@
     "valid_records": 80,
     "invalid_records": 0,
     "failed_pages": 0
+  },
+  {
+    "startTime": "2026-08-21T15:25:46.263Z",
+    "duration": 0.422,
+    "pages_fetched": 0,
+    "cache_hits": 84,
+    "valid_records": 80,
+    "invalid_records": 0,
+    "failed_pages": 0
   }
 ]

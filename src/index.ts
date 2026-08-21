@@ -23,7 +23,6 @@ let status: Status = {
   failed_pages: 0,
 }
 
-
 const BookSchema = z.object({
   title: z.string(),
   product_url: z.string().url(),
