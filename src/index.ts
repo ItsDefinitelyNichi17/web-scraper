@@ -112,11 +112,9 @@ function parseBookPageRecord(url: string, pageNumber: number, source_page_url?: 
     } else {
       fs.writeFileSync("output/error.json", JSON.stringify({ ErrorLogged: { reason: e.message, data: result }}, null, 2)) // initialize the error.json
     }
-
     return
   }
 }
-
 
 try {
   if(!fs.existsSync("output/")) {
